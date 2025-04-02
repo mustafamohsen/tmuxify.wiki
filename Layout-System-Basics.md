@@ -7,7 +7,18 @@ Tmuxify supports two primary ways to divide your terminal screen:
 - **Horizontal Split**: Divides the screen with panels side by side
 - **Vertical Split**: Divides the screen with panels stacked top to bottom
 
-![Split Types Diagram](https://raw.githubusercontent.com/wiki/mustafamohsen/tmuxify/images/split-types.png)
+```
+Horizontal Split:          Vertical Split:
++-------+-------+         +-------------+
+|       |       |         |             |
+|   A   |   B   |         |      A      |
+|       |       |         |             |
++-------+-------+         +-------------+
+                          |             |
+                          |      B      |
+                          |             |
+                          +-------------+
+```
 
 ## Basic Layout Configuration
 
