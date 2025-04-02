@@ -95,4 +95,4 @@ tmuxify --export my-layout.yml
 
 This creates a YAML file that you can use as a starting point for a custom layout. Note that the exported layout will be a simplified representation that you may want to refine further.
 
-Continue to [[Creating Custom Layouts](https://claude.ai/chat/Creating-Custom-Layouts)](Creating-Custom-Layouts) to learn how to design more complex workspace arrangements.
+Continue to [[Creating Custom Layouts](https://github.com/mustafamohsen/tmuxify/wiki/Creating-Custom-Layout)](Creating-Custom-Layouts) to learn how to design more complex workspace arrangements.
