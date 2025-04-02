@@ -1,6 +1,4 @@
-# Tips & Troubleshooting
-
-This page provides helpful tips and solutions to common issues you might encounter when using Tmuxify.
+Here are some helpful tips and solutions to common issues you might encounter when using Tmuxify.
 
 ## Best Practices
 
