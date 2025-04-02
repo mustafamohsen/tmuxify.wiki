@@ -1,6 +1,0 @@
-* [Home] (https://github.com/mustafamohsen/tmuxify/wiki)
-* [Layout System Basics](https://github.com/mustafamohsen/tmuxify/wiki/Layout-System-Basics)
-* [Creating Custom Layouts](https://github.com/mustafamohsen/tmuxify/wiki/Creating-Custom-Layout)
-* [Layout Examples](https://github.com/mustafamohsen/tmuxify/wiki/Layout-Examples)
-* [Categorized Layout Examples](https://github.com/mustafamohsen/tmuxify/wiki/Categorized-Layout-Examples)
-* [Tips and Troubleshooting](https://github.com/mustafamohsen/tmuxify/wiki/Tips-&-Troubleshooting)
