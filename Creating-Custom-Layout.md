@@ -1,5 +1,3 @@
-# Creating Custom Layouts
-
 This guide will walk you through creating your own custom layouts with Tmuxify. You'll learn how to design complex workspace arrangements to suit your specific needs.
 
 ## Step 1: Create Your Configuration File
