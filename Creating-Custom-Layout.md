@@ -89,6 +89,24 @@ The `command` property lets you specify what should run when a panel is created:
 
 You can use any command that you would normally type in your terminal.
 
+### Using Environment Variables
+
+Tmuxify supports environment variables in commands, which can make your layouts more flexible:
+
+```yaml
+- id: editor
+  size: 60%
+  command: "$EDITOR ."  # Uses your preferred editor
+```
+
+```yaml
+- id: project
+  size: 50%
+  command: "cd ${PROJECT_DIR} && ls -la"  # Uses PROJECT_DIR environment variable
+```
+
+This allows you to create layouts that adapt to different environments or user preferences.
+
 ## Example: 3-Column Development Layout
 
 Here's an example of a more advanced layout with three columns:
@@ -122,11 +140,13 @@ This creates:
 
 ```
 |--------------------------------------------------|
-|                |                |                |
-|                |                |      git       |
-|                |                |----------------|
-|     editor     |    preview     |                |
-|                |                |    terminal    |
-|                |                |                |
+|                |                |                 |
+|                |                |      git        |
+|                |                |-----------------|
+|     editor     |    preview     |                 |
+|                |                |    terminal     |
+|                |                |                 |
 |--------------------------------------------------|
 ```
+
+Continue to [[Layout Examples](https://claude.ai/chat/Layout-Examples)](Layout-Examples) to see more pre-built layouts for different workflows.
