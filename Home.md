@@ -41,11 +41,3 @@ tmuxify
 ```
 
 This will either create a new workspace or connect to an existing one.
-
-## Wiki Pages
-
-- [[Layout System Basics](https://claude.ai/chat/Layout-System-Basics)](Layout-System-Basics) - Understanding the fundamentals
-- [[Creating Custom Layouts](https://claude.ai/chat/Creating-Custom-Layouts)](Creating-Custom-Layouts) - Design your own workspace
-- [[Layout Examples](https://claude.ai/chat/Layout-Examples)](Layout-Examples) - Pre-built layouts for common needs
-- [[Categorized Layout Examples](https://claude.ai/chat/Categorized-Layout-Examples)](Categorized-Layout-Examples) - Browse layouts by category
-- [[Tips and Troubleshooting](https://claude.ai/chat/Tips-and-Troubleshooting)](Tips-and-Troubleshooting) - Best practices and solutions
