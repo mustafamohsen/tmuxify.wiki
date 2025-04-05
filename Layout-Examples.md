@@ -280,4 +280,4 @@ For more examples, check the `examples/layouts/` directory in the Tmuxify reposi
 - System Monitoring
 - And more...
 
-Continue to [[Tips & Troubleshooting](https://claude.ai/chat/Tips-and-Troubleshooting)](Tips-and-Troubleshooting) for best practices and solutions to common issues.
+Continue to [[Tips & Troubleshooting](https://github.com/mustafamohsen/tmuxify/wiki/Tips-&-Troubleshooting)](Tips-and-Troubleshooting) for best practices and solutions to common issues.
