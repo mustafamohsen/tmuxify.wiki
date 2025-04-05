@@ -1,7 +1,5 @@
 This page showcases a variety of pre-built layouts for different workflows. You can use these examples as-is or as starting points for your own custom layouts.
 
-For a more comprehensive collection of layouts organized by category, see [[Categorized Layout Examples](https://claude.ai/chat/Categorized-Layout-Examples)](Categorized-Layout-Examples).
-
 ## Basic Layouts
 
 ### Basic 2-Pane Layout
