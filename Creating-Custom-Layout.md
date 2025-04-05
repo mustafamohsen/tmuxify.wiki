@@ -149,4 +149,4 @@ This creates:
 |--------------------------------------------------|
 ```
 
-Continue to [[Layout Examples](https://claude.ai/chat/Layout-Examples)](Layout-Examples) to see more pre-built layouts for different workflows.
+Continue to [[Layout Examples](https://github.com/mustafamohsen/tmuxify/wiki/Layout-Examples)](Layout-Examples) to see more pre-built layouts for different workflows.
